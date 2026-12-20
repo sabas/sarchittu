@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="JOSM GPX export" xmlns="http://www.topografix.com/GPX/1/1"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <desc>Percorso a Columbaris</desc>
+    <author>
+      <name>sarchittuorg</name>
+    </author>
+    <copyright author="sarchittuorg">
+      <year>2011</year>
+      <license>http://creativecommons.org/licenses/by-sa/2.5</license>
+    </copyright>
+    <bounds minlat="40.089438799999996" minlon="8.4922504" maxlat="40.098328699999996" maxlon="8.508664999999999" />
+  </metadata>
+  <trk>    <trkseg>
+      <trkpt lat="40.08943883030441" lon="8.493070259564938">
+      </trkpt>
+      <trkpt lat="40.090074795569215" lon="8.49251796585902">
+      </trkpt>
+      <trkpt lat="40.0908283631567" lon="8.492472415862657">
+      </trkpt>
+      <trkpt lat="40.09116811922457" lon="8.492546434606748">
+      </trkpt>
+      <trkpt lat="40.09348102892083" lon="8.492250359630379">
+      </trkpt>
+      <trkpt lat="40.09372494701885" lon="8.492312990875382">
+      </trkpt>
+      <trkpt lat="40.09386432839665" lon="8.492540740857203">
+      </trkpt>
+      <trkpt lat="40.0938904623732" lon="8.492779878338114">
+      </trkpt>
+      <trkpt lat="40.093768503730075" lon="8.49351437202949">
+      </trkpt>
+      <trkpt lat="40.09379899341135" lon="8.493947096994953">
+      </trkpt>
+      <trkpt lat="40.09399935383416" lon="8.494806853176327">
+      </trkpt>
+      <trkpt lat="40.09479207841877" lon="8.495797565597252">
+      </trkpt>
+      <trkpt lat="40.095702393611774" lon="8.496532059288628">
+      </trkpt>
+      <trkpt lat="40.095963725867264" lon="8.496754115520902">
+      </trkpt>
+      <trkpt lat="40.097949818211845" lon="8.497300715477275">
+      </trkpt>
+      <trkpt lat="40.09828953872818" lon="8.497312102976366">
+      </trkpt>
+      <trkpt lat="40.098328737140164" lon="8.497499996711369">
+      </trkpt>
+      <trkpt lat="40.09806741396713" lon="8.498365446642293">
+      </trkpt>
+      <trkpt lat="40.09796288441691" lon="8.499185346576848">
+      </trkpt>
+      <trkpt lat="40.09798901681952" lon="8.500677108957783">
+      </trkpt>
+      <trkpt lat="40.09766671648596" lon="8.501326196405973">
+      </trkpt>
+      <trkpt lat="40.09703517762232" lon="8.501605190133706">
+      </trkpt>
+      <trkpt lat="40.09663447406274" lon="8.502009446351439">
+      </trkpt>
+      <trkpt lat="40.096451543392384" lon="8.502333990075535">
+      </trkpt>
+      <trkpt lat="40.09599857009218" lon="8.502835040035542">
+      </trkpt>
+      <trkpt lat="40.09596372586728" lon="8.503085565015548">
+      </trkpt>
+      <trkpt lat="40.096076969532994" lon="8.503267765001004">
+      </trkpt>
+      <trkpt lat="40.09625990121028" lon="8.50343857748737">
+      </trkpt>
+      <trkpt lat="40.09658220820711" lon="8.503825752456466">
+      </trkpt>
+      <trkpt lat="40.097736403173926" lon="8.504617183643298">
+      </trkpt>
+      <trkpt lat="40.097845288481" lon="8.504833546126028">
+      </trkpt>
+      <trkpt lat="40.097592674301815" lon="8.505596508565128">
+      </trkpt>
+      <trkpt lat="40.09740539077051" lon="8.505977989784682">
+      </trkpt>
+      <trkpt lat="40.097244239412376" lon="8.506575833486963">
+      </trkpt>
+      <trkpt lat="40.096669317944205" lon="8.506894683461514">
+      </trkpt>
+      <trkpt lat="40.09627732324913" lon="8.506900377211057">
+      </trkpt>
+      <trkpt lat="40.09588097076163" lon="8.507145208441516">
+      </trkpt>
+      <trkpt lat="40.095393149146375" lon="8.507481139664701">
+      </trkpt>
+      <trkpt lat="40.09549191936804" lon="8.507484902094403">
+      </trkpt>
+      <trkpt lat="40.09551332781036" lon="8.507631828162674">
+      </trkpt>
+      <trkpt lat="40.09532957179457" lon="8.507976987815125">
+      </trkpt>
+      <trkpt lat="40.09513154291139" lon="8.50847607001529">
+      </trkpt>
+      <trkpt lat="40.09490318456494" lon="8.508664974960212">
+      </trkpt>
+      <trkpt lat="40.09441435240378" lon="8.508581017206915">
+      </trkpt>
+      <trkpt lat="40.0938791306822" lon="8.508571688567658">
+      </trkpt>
+      <trkpt lat="40.093661473755496" lon="8.508530702538588">
+      </trkpt>
+      <trkpt lat="40.09345815046909" lon="8.50856500168585">
+      </trkpt>
+      <trkpt lat="40.09341912347916" lon="8.508368225701554">
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

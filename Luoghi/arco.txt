@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="JOSM GPX export" xmlns="http://www.topografix.com/GPX/1/1"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <desc>Percorso all&apos;Arco</desc>
+    <author>
+      <name>sarchittuorg</name>
+    </author>
+    <bounds minlat="40.0895428" minlon="8.4877713" maxlat="40.0957407" maxlon="8.4924318" />
+  </metadata>
+  <trk>   
+  <trkseg>
+      <trkpt lat="40.089563500993236" lon="8.492435485701256">
+      </trkpt>
+      <trkpt lat="40.09089904987357" lon="8.491777216096905">
+      </trkpt>
+      <trkpt lat="40.09093034860814" lon="8.491961320637776">
+      </trkpt>
+      <trkpt lat="40.091425909987436" lon="8.49173630397671">
+      </trkpt>
+      <trkpt lat="40.091368529380844" lon="8.491477193882146">
+      </trkpt>
+      <trkpt lat="40.091483290545625" lon="8.491429463075253">
+      </trkpt>
+      <trkpt lat="40.09143425625343" lon="8.491227357201495">
+      </trkpt>
+	   <trkpt lat="40.092248846892076" lon="8.490882604401992">
+      </trkpt>
+      </trkseg>
+	    <trkseg>
+		
+	 <trkpt lat="40.092248846892076" lon="8.490882604401992">
+      </trkpt>
+      <trkpt lat="40.092335646959114" lon="8.490660042468136">
+      </trkpt>
+      <trkpt lat="40.09237904695111" lon="8.490433116574794">
+      </trkpt>
+      <trkpt lat="40.09242244691545" lon="8.489778522651692">
+      </trkpt>
+      <trkpt lat="40.09246584685209" lon="8.48966505970502">
+      </trkpt>
+      <trkpt lat="40.09252927747895" lon="8.48963014802912">
+      </trkpt>
+      <trkpt lat="40.09329377880524" lon="8.489276667310644">
+      </trkpt>
+      <trkpt lat="40.09351411383784" lon="8.489241755634744">
+      </trkpt>
+      <trkpt lat="40.09389135246472" lon="8.48929848710808">
+      </trkpt>
+      <trkpt lat="40.09425713172346" lon="8.489628088240242">
+      </trkpt>
+      <trkpt lat="40.094381906441455" lon="8.489668306490877">
+      </trkpt>
+      <trkpt lat="40.095327110230826" lon="8.489645963018305">
+      </trkpt>
+      <trkpt lat="40.09541769869304" lon="8.489583401295093">
+      </trkpt>
+      <trkpt lat="40.09553392522265" lon="8.489435934376097">
+      </trkpt>
+      <trkpt lat="40.095740739585935" lon="8.488779036282383">
+      </trkpt>
+      <trkpt lat="40.09532027336086" lon="8.488115435146895">
+      </trkpt>
+      <trkpt lat="40.095145932944654" lon="8.488050639076429">
+      </trkpt>
+      <trkpt lat="40.094930570637416" lon="8.487820501308901">
+      </trkpt>
+      <trkpt lat="40.09479383231083" lon="8.487771345669236">
+      </trkpt>
+    </trkseg>
+	
+	 <trkseg>
+      <trkpt lat="40.089563500993236" lon="8.492435485701256">
+      </trkpt>
+      <trkpt lat="40.08961566656643" lon="8.492080913992906">
+      </trkpt>
+      <trkpt lat="40.08947481942706" lon="8.491869534705238">
+      </trkpt>
+      <trkpt lat="40.08985041115104" lon="8.491603605923979">
+      </trkpt>
+      <trkpt lat="40.09074764965791" lon="8.491167209975242">
+      </trkpt>
+      <trkpt lat="40.09118061517164" lon="8.490962649374271">
+      </trkpt>
+      <trkpt lat="40.091290160226485" lon="8.490996742807766">
+      </trkpt>
+      <trkpt lat="40.09215608159759" lon="8.49062853372602">
+      </trkpt>
+      <trkpt lat="40.092248846892076" lon="8.490882604401992">
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

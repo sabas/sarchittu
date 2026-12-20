@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="JOSM GPX export" xmlns="http://www.topografix.com/GPX/1/1"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <desc>Balena</desc>
+    <author>
+      <name>sarchittuorg</name>
+    </author>
+    <copyright author="sarchittuorg">
+      <year>2011</year>
+      <license>http://creativecommons.org/licenses/by-sa/2.5</license>
+    </copyright>
+    <bounds minlat="40.08406" minlon="8.4891265" maxlat="40.0894267" maxlon="8.4949054" />
+  </metadata>
+  <trk>    <trkseg>
+      <trkpt lat="40.08941369306353" lon="8.492706328464978">
+      </trkpt>
+      <trkpt lat="40.08942673448928" lon="8.493132496383666">
+      </trkpt>
+      <trkpt lat="40.08919850917792" lon="8.493499000793737">
+      </trkpt>
+      <trkpt lat="40.08876813936587" lon="8.4947775045498">
+      </trkpt>
+      <trkpt lat="40.088676848449865" lon="8.494862738133538">
+      </trkpt>
+      <trkpt lat="40.08854643264316" lon="8.494905354925406">
+      </trkpt>
+      <trkpt lat="40.08785522469612" lon="8.494751934474678">
+      </trkpt>
+      <trkpt lat="40.08770524468657" lon="8.494564420590455">
+      </trkpt>
+      <trkpt lat="40.08771828643965" lon="8.494325766555992">
+      </trkpt>
+      <trkpt lat="40.08803780860956" lon="8.493558664302354">
+      </trkpt>
+      <trkpt lat="40.08807041282828" lon="8.493354103701384">
+      </trkpt>
+      <trkpt lat="40.0879008707204" lon="8.493217729967403">
+      </trkpt>
+      <trkpt lat="40.08777045342698" lon="8.493158066458788">
+      </trkpt>
+      <trkpt lat="40.0872553026752" lon="8.493302963551141">
+      </trkpt>
+      <trkpt lat="40.08614021617661" lon="8.49307283287505">
+      </trkpt>
+      <trkpt lat="40.08599675342957" lon="8.493013169366433">
+      </trkpt>
+      <trkpt lat="40.08593154299005" lon="8.492944982499443">
+      </trkpt>
+      <trkpt lat="40.08587285354109" lon="8.492638141597988">
+      </trkpt>
+      <trkpt lat="40.085905458796766" lon="8.492408010921897">
+      </trkpt>
+      <trkpt lat="40.085761995554996" lon="8.492118216737191">
+      </trkpt>
+      <trkpt lat="40.08537073063165" lon="8.491939226211342">
+      </trkpt>
+      <trkpt lat="40.084653405764925" lon="8.491768759043868">
+      </trkpt>
+      <trkpt lat="40.08405997675323" lon="8.49168352546013">
+      </trkpt>
+      <trkpt lat="40.084627321081896" lon="8.491197694032827">
+      </trkpt>
+      <trkpt lat="40.085416378321916" lon="8.49127440425819">
+      </trkpt>
+      <trkpt lat="40.08554680012545" lon="8.491129507165839">
+      </trkpt>
+      <trkpt lat="40.085625053087625" lon="8.49089085313137">
+      </trkpt>
+      <trkpt lat="40.08566417953498" lon="8.490669245813654">
+      </trkpt>
+      <trkpt lat="40.085631574163756" lon="8.490370928270574">
+      </trkpt>
+      <trkpt lat="40.085794600863764" lon="8.490055564010746">
+      </trkpt>
+      <trkpt lat="40.08582720615692" lon="8.489816909976279">
+      </trkpt>
+      <trkpt lat="40.08564461631412" lon="8.489458928924583">
+      </trkpt>
+      <trkpt lat="40.085566363374426" lon="8.489254368323614">
+      </trkpt>
+      <trkpt lat="40.08560548985552" lon="8.489126517948007">
+      </trkpt>
+      <trkpt lat="40.085788079803265" lon="8.489143564664754">
+      </trkpt>
+      <trkpt lat="40.086140216176624" lon="8.489220274890117">
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

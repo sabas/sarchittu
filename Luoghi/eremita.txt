@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="JOSM GPX export" xmlns="http://www.topografix.com/GPX/1/1"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <desc>S&apos;Eremita</desc>
+    <author>
+      <name>sarchittuorg</name>
+    </author>
+    <copyright author="sarchittuorg">
+      <year>2011</year>
+      <license>http://creativecommons.org/licenses/by-sa/2.5</license>
+    </copyright>
+    <bounds minlat="40.0341246" minlon="8.4916809" maxlat="40.0894639" maxlon="8.5395673" />
+  </metadata>
+  <trk>    <trkseg>
+      <trkpt lat="40.08946387938911" lon="8.493055582652742">
+      </trkpt>
+      <trkpt lat="40.089187378398634" lon="8.493514307591715">
+      </trkpt>
+      <trkpt lat="40.08875135532384" lon="8.494862680897178">
+      </trkpt>
+      <trkpt lat="40.087889935673736" lon="8.49473757409564">
+      </trkpt>
+      <trkpt lat="40.087677237785684" lon="8.494445658225384">
+      </trkpt>
+      <trkpt lat="40.08801755408755" lon="8.493625513637525">
+      </trkpt>
+      <trkpt lat="40.08804945865362" lon="8.493305796255818">
+      </trkpt>
+      <trkpt lat="40.08777295191755" lon="8.493166788698554">
+      </trkpt>
+      <trkpt lat="40.087251840015746" lon="8.493236292477187">
+      </trkpt>
+      <trkpt lat="40.08599690110572" lon="8.492999979629838">
+      </trkpt>
+      <trkpt lat="40.08584800851336" lon="8.492680262248129">
+      </trkpt>
+      <trkpt lat="40.085869278903644" lon="8.492179835041979">
+      </trkpt>
+      <trkpt lat="40.08498655212204" lon="8.49177671312591">
+      </trkpt>
+      <trkpt lat="40.08423782067547" lon="8.491680853514419">
+      </trkpt>
+      <trkpt lat="40.082032418385005" lon="8.49169508788828">
+      </trkpt>
+      <trkpt lat="40.08086706585807" lon="8.491972658178625">
+      </trkpt>
+      <trkpt lat="40.07831846839494" lon="8.491773376944531">
+      </trkpt>
+      <trkpt lat="40.078078851761745" lon="8.49185166600078">
+      </trkpt>
+      <trkpt lat="40.076924323437716" lon="8.492570501880905">
+      </trkpt>
+      <trkpt lat="40.07468515662311" lon="8.494085128224855">
+      </trkpt>
+      <trkpt lat="40.07366400267534" lon="8.495428497258256">
+      </trkpt>
+      <trkpt lat="40.072683680480566" lon="8.496353731559406">
+      </trkpt>
+      <trkpt lat="40.072547523504156" lon="8.496264766722758">
+      </trkpt>
+      <trkpt lat="40.07241136625554" lon="8.495766563637522">
+      </trkpt>
+      <trkpt lat="40.07255433135944" lon="8.495232774617628">
+      </trkpt>
+      <trkpt lat="40.07283345284022" lon="8.494485469989774">
+      </trkpt>
+      <trkpt lat="40.072819837184774" lon="8.494067335257526">
+      </trkpt>
+      <trkpt lat="40.07258837062565" lon="8.49362251107428">
+      </trkpt>
+      <trkpt lat="40.07215947462803" lon="8.49353354623763">
+      </trkpt>
+      <trkpt lat="40.071825886984826" lon="8.493782647780247">
+      </trkpt>
+      <trkpt lat="40.06855119501338" lon="8.497688204109142">
+      </trkpt>
+      <trkpt lat="40.06554187980006" lon="8.501264590542434">
+      </trkpt>
+      <trkpt lat="40.06508570503114" lon="8.501682725274685">
+      </trkpt>
+      <trkpt lat="40.06460910126343" lon="8.501798379562327">
+      </trkpt>
+      <trkpt lat="40.064268667959375" lon="8.501718311209343">
+      </trkpt>
+      <trkpt lat="40.06393504167094" lon="8.501424727248404">
+      </trkpt>
+      <trkpt lat="40.063819293393216" lon="8.501006592516152">
+      </trkpt>
+      <trkpt lat="40.06380567593584" lon="8.499983496894687">
+      </trkpt>
+      <trkpt lat="40.0635537524836" lon="8.49950308677678">
+      </trkpt>
+      <trkpt lat="40.06300224113349" lon="8.499405225456469">
+      </trkpt>
+      <trkpt lat="40.06119107369103" lon="8.499253985234168">
+      </trkpt>
+      <trkpt lat="40.06062592512241" lon="8.499325157103485">
+      </trkpt>
+      <trkpt lat="40.05845380446396" lon="8.500713008555213">
+      </trkpt>
+      <trkpt lat="40.06042846246929" lon="8.505766211276882">
+      </trkpt>
+      <trkpt lat="40.06042165340208" lon="8.506202138976462">
+      </trkpt>
+      <trkpt lat="40.06024461741576" lon="8.506629170192378">
+      </trkpt>
+      <trkpt lat="40.052839122044375" lon="8.523038595304746">
+      </trkpt>
+      <trkpt lat="40.050471602620554" lon="8.523316610419272">
+      </trkpt>
+      <trkpt lat="40.04420658991719" lon="8.532160966250206">
+      </trkpt>
+      <trkpt lat="40.039085079666606" lon="8.534524094723695">
+      </trkpt>
+      <trkpt lat="40.03692993958028" lon="8.53652232835937">
+      </trkpt>
+      <trkpt lat="40.03571843274273" lon="8.539007012825355">
+      </trkpt>
+      <trkpt lat="40.03564868258269" lon="8.53924387280645">
+      </trkpt>
+      <trkpt lat="40.03564868258269" lon="8.539530837783545">
+      </trkpt>
+      <trkpt lat="40.03561031996427" lon="8.539567277780638">
+      </trkpt>
+      <trkpt lat="40.035470819351715" lon="8.539007012825355">
+      </trkpt>
+      <trkpt lat="40.03505929088207" lon="8.538688162850805">
+      </trkpt>
+      <trkpt lat="40.034937226875414" lon="8.538642612854442">
+      </trkpt>
+      <trkpt lat="40.0346547350507" lon="8.538269102884254">
+      </trkpt>
+      <trkpt lat="40.034396655076904" lon="8.537954807909342">
+      </trkpt>
+      <trkpt lat="40.03422925132845" lon="8.537845487918066">
+      </trkpt>
+      <trkpt lat="40.03412462377701" lon="8.537708837928975">
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
